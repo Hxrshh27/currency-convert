@@ -1,0 +1,52 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  margin: 0;
+  padding: 0;
+}
+
+.converter-container {
+  max-width: 800px;
+  margin: 40px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2, h3 {
+  text-align: center;
+}
+
+.converter-box {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+input, select {
+  padding: 8px;
+  font-size: 16px;
+}
+
+.highlight {
+  color: #007bff;
+  font-weight: bold;
+}
+
+.daily-changes table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.daily-changes th, .daily-changes td {
+  padding: 10px;
+  text-align: center;
+  border: 1px solid #ddd;
+}
+
+.daily-changes th {
+  background-color: #f2f2f2;
+}
